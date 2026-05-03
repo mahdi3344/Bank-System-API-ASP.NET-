@@ -1,0 +1,254 @@
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\appsettings.Development.json
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\appsettings.json
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.staticwebassets.endpoints.json
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.exe
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.deps.json
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.runtimeconfig.json
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.pdb
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Azure.Core.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Azure.Identity.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.ClientModel.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.dll
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Developer Plan and Projects\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.AssemblyReference.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfoInputs.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfo.cs
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.CoreCompileInputs.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cs
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\scopedcss\bundle\Server Side Bank System.styles.css
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\staticwebassets.development.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server S.479613B5.Up2Date
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.dll
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\refint\Server Side Bank System.dll
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.pdb
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.genruntimeconfig.cache
+D:\Developer Plan and Projects\Server Side Bank System\obj\Debug\net8.0\ref\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\appsettings.Development.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\appsettings.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.staticwebassets.endpoints.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.exe
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.deps.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.runtimeconfig.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.pdb
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Azure.Core.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Azure.Identity.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.ClientModel.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.AssemblyReference.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfoInputs.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfo.cs
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.CoreCompileInputs.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cs
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\scopedcss\bundle\Server Side Bank System.styles.css
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\staticwebassets.development.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server S.479613B5.Up2Date
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\refint\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.pdb
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.genruntimeconfig.cache
+D:\Mahdi's core Projects\Bank System\Server Side Bank System\obj\Debug\net8.0\ref\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\appsettings.Development.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\appsettings.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.staticwebassets.endpoints.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.exe
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.deps.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.runtimeconfig.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Server Side Bank System.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Azure.Core.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Azure.Identity.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.ClientModel.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.AssemblyReference.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfoInputs.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.AssemblyInfo.cs
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.csproj.CoreCompileInputs.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cs
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.MvcApplicationPartsAssemblyInfo.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\scopedcss\bundle\Server Side Bank System.styles.css
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\staticwebassets.development.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server S.479613B5.Up2Date
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\refint\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\Server Side Bank System.genruntimeconfig.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\obj\Debug\net8.0\ref\Server Side Bank System.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\Server Side Bank System\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll

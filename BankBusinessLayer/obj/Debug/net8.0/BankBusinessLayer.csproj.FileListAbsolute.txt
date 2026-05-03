@@ -1,0 +1,45 @@
+D:\Developer Plan and Projects\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.deps.json
+D:\Developer Plan and Projects\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Developer Plan and Projects\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Developer Plan and Projects\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.dll
+D:\Developer Plan and Projects\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.AssemblyReference.cache
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfoInputs.cache
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfo.cs
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.CoreCompileInputs.cache
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusi.6BD26524.Up2Date
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.dll
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\refint\BankBusinessLayer.dll
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.pdb
+D:\Developer Plan and Projects\BankBusinessLayer\obj\Debug\net8.0\ref\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.deps.json
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.dll
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.AssemblyReference.cache
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfoInputs.cache
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfo.cs
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.CoreCompileInputs.cache
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusi.6BD26524.Up2Date
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\refint\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank System\BankBusinessLayer\obj\Debug\net8.0\ref\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.deps.json
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\bin\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\bin\Debug\net8.0\BankDataLayer.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.AssemblyReference.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfoInputs.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.AssemblyInfo.cs
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.csproj.CoreCompileInputs.cache
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusi.6BD26524.Up2Date
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\refint\BankBusinessLayer.dll
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\BankBusinessLayer.pdb
+D:\Mahdi's core Projects\Bank system with JWT edition\BankBusinessLayer\obj\Debug\net8.0\ref\BankBusinessLayer.dll
